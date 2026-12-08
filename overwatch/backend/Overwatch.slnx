@@ -1,0 +1,6 @@
+<Solution>
+  <Project Path="Overwatch.API/Overwatch.API.csproj" />
+  <Project Path="Overwatch.Application/Overwatch.Application.csproj" />
+  <Project Path="Overwatch.Domain/Overwatch.Domain.csproj" />
+  <Project Path="Overwatch.Infrastructure/Overwatch.Infrastructure.csproj" />
+</Solution>

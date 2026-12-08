@@ -1,0 +1,66 @@
+# ==========================
+# .NET / C# / Backend
+# ==========================
+[Bb]in/
+[Oo]bj/
+[Ll]og/
+[Ll]ogs/
+[Tt]emp/
+[Tt]mp/
+.vs/
+*.user
+*.suo
+*.userosscache
+*.sln.docstates
+x64/
+x86/
+[Aa]pp_Data/
+*.rsuser
+*.cache
+
+# User-specific .NET settings
+*.pubxml
+*.azurePubxml
+*.publishSettings
+
+# .NET Aspire or local environment files
+.env
+*.development.json
+# ...but keep the shared development appsettings (DB/JWT dev config) tracked:
+!appsettings.Development.json
+
+# ==========================
+# Node / React / Frontend
+# ==========================
+node_modules/
+jspm_packages/
+lib/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+lerna-debug.log*
+
+# Build outputs
+dist/
+build/
+.output/
+
+# Editor directories and files
+.vscode/*
+!.vscode/extensions.json
+!.vscode/settings.json
+.idea/
+*.suo
+*.ntvs*
+*.njsproj
+*.sw?
+
+# OS files
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
